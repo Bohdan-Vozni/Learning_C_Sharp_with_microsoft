@@ -1,0 +1,1928 @@
+{
+  "Version": 1,
+  "Hash": "jeVU+C3D5YNXIWMyQyYVJZztpBJhmPGc/2QhfDueALs=",
+  "Source": "Shop",
+  "BasePath": "_content/Shop",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Shop\\wwwroot",
+      "Source": "Shop",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "js/bootstrap.min.js#[.{fingerprint=0j3bgjxly4}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "s9vzkbm4vd",
+      "Integrity": "EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-6ngkzjkxk6.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/footer_style#[.{fingerprint=6ngkzjkxk6}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "1hsd03c2xx",
+      "Integrity": "mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-s7o0n89xzs.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/header_style#[.{fingerprint=s7o0n89xzs}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "wuei9lwjod",
+      "Integrity": "uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-cjz6hxwgmd.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/main_style#[.{fingerprint=cjz6hxwgmd}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "z4f3z10of1",
+      "Integrity": "nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/bootstrap.min.css#[.{fingerprint=v0zj4ognzu}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "77t5enldb7",
+      "Integrity": "Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/bootstrap.min.css#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v0zj4ognzu",
+      "Integrity": "8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/footer_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6ngkzjkxk6",
+      "Integrity": "QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\footer_style.css"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/header_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "s7o0n89xzs",
+      "Integrity": "mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\header_style.css"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/main_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cjz6hxwgmd",
+      "Integrity": "mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\main_style.css"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "img/audirs7#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9thtgfxiyk",
+      "Integrity": "k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\audirs7.jpg"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "img/teslavodel3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4zgtzf2wxo",
+      "Integrity": "0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\teslavodel3.jpg"
+    },
+    {
+      "Identity": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "js/bootstrap.min.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0j3bgjxly4",
+      "Integrity": "ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\bootstrap.min.js.map"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/bootstrap.min.css.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010874175"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "589892"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.map.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.v0zj4ognzu.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010874175"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0zj4ognzu"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.v0zj4ognzu.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "589892"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0zj4ognzu"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.v0zj4ognzu.map.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0zj4ognzu"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap.min.css.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.6ngkzjkxk6.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-6ngkzjkxk6.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002178649237"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "458"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:25:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6ngkzjkxk6"
+        },
+        {
+          "Name": "label",
+          "Value": "css/footer_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.6ngkzjkxk6.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "896"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:25:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6ngkzjkxk6"
+        },
+        {
+          "Name": "label",
+          "Value": "css/footer_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.6ngkzjkxk6.css.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-6ngkzjkxk6.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "458"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:25:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6ngkzjkxk6"
+        },
+        {
+          "Name": "label",
+          "Value": "css/footer_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-6ngkzjkxk6.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002178649237"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "458"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:25:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "896"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:25:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QkCposYowVQUVKa/zQRqm0PDRlgKZcz9Z01KSd+M1R4="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.css.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-6ngkzjkxk6.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "458"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:25:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mwIgeTtT2v3uCZOjTmWzVLgZXRnDu81lGc5iVhtNCDg="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-s7o0n89xzs.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001501501502"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 15:50:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1685"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 15:50:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.css.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-s7o0n89xzs.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 15:50:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.s7o0n89xzs.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-s7o0n89xzs.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001501501502"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 15:50:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s7o0n89xzs"
+        },
+        {
+          "Name": "label",
+          "Value": "css/header_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.s7o0n89xzs.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1685"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 15:50:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s7o0n89xzs"
+        },
+        {
+          "Name": "label",
+          "Value": "css/header_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mOFjL/a1CCBbQ5WWBfTdF3V0myic491cZj0BhQdp6h4="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.s7o0n89xzs.css.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-s7o0n89xzs.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 15:50:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s7o0n89xzs"
+        },
+        {
+          "Name": "label",
+          "Value": "css/header_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uPhfmrgIoXARjcAWVjDoRtkx8zsK03nBiRPtFC/Vie0="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.cjz6hxwgmd.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-cjz6hxwgmd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004629629630"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "215"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:29:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cjz6hxwgmd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.cjz6hxwgmd.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "344"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:29:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cjz6hxwgmd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.cjz6hxwgmd.css.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-cjz6hxwgmd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "215"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:29:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cjz6hxwgmd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-cjz6hxwgmd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004629629630"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "215"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:29:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.css",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "344"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:29:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mDGIGm82/qe6U9AMVdRx8ztmMBWcw92DprBvTijIOYs="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.css.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-cjz6hxwgmd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "215"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:29:18 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-nekYohWyLhq4tzh4r7vVgLv+niH2GRqVIDEIuCH24gU="
+        }
+      ]
+    },
+    {
+      "Route": "img/audirs7.9thtgfxiyk.jpg",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11205"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:12:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9thtgfxiyk"
+        },
+        {
+          "Name": "label",
+          "Value": "img/audirs7.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA="
+        }
+      ]
+    },
+    {
+      "Route": "img/audirs7.jpg",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11205"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:12:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA="
+        }
+      ]
+    },
+    {
+      "Route": "img/teslavodel3.4zgtzf2wxo.jpg",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 15:22:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4zgtzf2wxo"
+        },
+        {
+          "Name": "label",
+          "Value": "img/teslavodel3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo="
+        }
+      ]
+    },
+    {
+      "Route": "img/teslavodel3.jpg",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 15:22:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.0j3bgjxly4.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000018009905"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0j3bgjxly4"
+        },
+        {
+          "Name": "label",
+          "Value": "js/bootstrap.min.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.0j3bgjxly4.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "220561"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0j3bgjxly4"
+        },
+        {
+          "Name": "label",
+          "Value": "js/bootstrap.min.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.0j3bgjxly4.map.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0j3bgjxly4"
+        },
+        {
+          "Name": "label",
+          "Value": "js/bootstrap.min.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000018009905"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.map",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "220561"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.map.gz",
+      "AssetFile": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\clone_project_web\\First_project_On_ASP.NET_Core\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8="
+        }
+      ]
+    }
+  ]
+}

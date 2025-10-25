@@ -1,0 +1,14 @@
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\bin\Debug\net9.0\Asynchronus_review.exe
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\bin\Debug\net9.0\Asynchronus_review.deps.json
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\bin\Debug\net9.0\Asynchronus_review.runtimeconfig.json
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\bin\Debug\net9.0\Asynchronus_review.dll
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\bin\Debug\net9.0\Asynchronus_review.pdb
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.GeneratedMSBuildEditorConfig.editorconfig
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.AssemblyInfoInputs.cache
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.AssemblyInfo.cs
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.csproj.CoreCompileInputs.cache
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.dll
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\refint\Asynchronus_review.dll
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.pdb
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\Asynchronus_review.genruntimeconfig.cache
+D:\learning_the_С_sharp_language\Learning_microsoft\Asynchronus_review\Asynchronus_review\obj\Debug\net9.0\ref\Asynchronus_review.dll

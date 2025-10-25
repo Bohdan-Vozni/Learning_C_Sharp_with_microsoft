@@ -1,0 +1,153 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css",
+      "PackagePath": "staticwebassets\\css\\ChangeInfoAuto_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\EditPersonalData_style.css",
+      "PackagePath": "staticwebassets\\css\\EditPersonalData_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\FindAutoForChange_style.css",
+      "PackagePath": "staticwebassets\\css\\FindAutoForChange_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\SearchForPlacesForCar_style.css",
+      "PackagePath": "staticwebassets\\css\\SearchForPlacesForCar_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css",
+      "PackagePath": "staticwebassets\\css\\addAuto_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "PackagePath": "staticwebassets\\css\\footer_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "PackagePath": "staticwebassets\\css\\header_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css",
+      "PackagePath": "staticwebassets\\css\\loginInSite.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "PackagePath": "staticwebassets\\css\\main_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css",
+      "PackagePath": "staticwebassets\\css\\personal_account.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css",
+      "PackagePath": "staticwebassets\\css\\shop_style.css"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\0a871788-ea9d-4bc2-92d7-3d63551b2c5d.jfif",
+      "PackagePath": "staticwebassets\\img\\0a871788-ea9d-4bc2-92d7-3d63551b2c5d.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\2545f54d-7cbd-4842-833d-c52a39063048.jpg",
+      "PackagePath": "staticwebassets\\img\\2545f54d-7cbd-4842-833d-c52a39063048.jpg"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\2e60ed14-766d-4bd2-be57-642486da19a6.jpg",
+      "PackagePath": "staticwebassets\\img\\2e60ed14-766d-4bd2-be57-642486da19a6.jpg"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\305b2403-2040-411e-af8c-71cb2e2e977f.jfif",
+      "PackagePath": "staticwebassets\\img\\305b2403-2040-411e-af8c-71cb2e2e977f.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\4ce1c711-dc30-48ad-a32c-57351e009854.jfif",
+      "PackagePath": "staticwebassets\\img\\4ce1c711-dc30-48ad-a32c-57351e009854.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\69422c7a-a11f-4146-9374-e3c1dc6fd8a8.jfif",
+      "PackagePath": "staticwebassets\\img\\69422c7a-a11f-4146-9374-e3c1dc6fd8a8.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\74e16443-1074-4e44-a08a-d8a5c87a63dc.jfif",
+      "PackagePath": "staticwebassets\\img\\74e16443-1074-4e44-a08a-d8a5c87a63dc.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\8f2cdf0e-4049-49ef-89a7-28e27821bde7.jfif",
+      "PackagePath": "staticwebassets\\img\\8f2cdf0e-4049-49ef-89a7-28e27821bde7.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\969004c8-4f4f-41b3-b1d7-99e22d58229a.png",
+      "PackagePath": "staticwebassets\\img\\969004c8-4f4f-41b3-b1d7-99e22d58229a.png"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\9f509ea4-ee3c-404d-a982-8685919849d6.jfif",
+      "PackagePath": "staticwebassets\\img\\9f509ea4-ee3c-404d-a982-8685919849d6.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\ac5f54e7-2048-479f-9e64-2846d43e9ab1.jpg",
+      "PackagePath": "staticwebassets\\img\\ac5f54e7-2048-479f-9e64-2846d43e9ab1.jpg"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\ad9d72cc-fd06-4c80-98f6-a3d3247e01c0.jfif",
+      "PackagePath": "staticwebassets\\img\\ad9d72cc-fd06-4c80-98f6-a3d3247e01c0.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\b909b70c-8c2e-4432-8015-bc3ca21a7930.jfif",
+      "PackagePath": "staticwebassets\\img\\b909b70c-8c2e-4432-8015-bc3ca21a7930.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\bcad2f7d-2a25-4d70-909c-a3e75a3545e4.jfif",
+      "PackagePath": "staticwebassets\\img\\bcad2f7d-2a25-4d70-909c-a3e75a3545e4.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\d2985cde-2a9f-4698-8131-6ea2560369a5.jfif",
+      "PackagePath": "staticwebassets\\img\\d2985cde-2a9f-4698-8131-6ea2560369a5.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\d98cba30-8055-498c-a591-5c9cd0851c2c.jfif",
+      "PackagePath": "staticwebassets\\img\\d98cba30-8055-498c-a591-5c9cd0851c2c.jfif"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\e98b674a-10ef-47de-9524-45eeaae4b594.jpg",
+      "PackagePath": "staticwebassets\\img\\e98b674a-10ef-47de-9524-45eeaae4b594.jpg"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\eeab5468-e2e6-43a4-b56f-8a765b21fe0a.jpg",
+      "PackagePath": "staticwebassets\\img\\eeab5468-e2e6-43a4-b56f-8a765b21fe0a.jpg"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js",
+      "PackagePath": "staticwebassets\\js\\AuditForPassword.js"
+    },
+    {
+      "Id": "D:\\learning_the_С_sharp_language\\Learning_microsoft\\Project-for-web-2-course-2-termProject-for-web-2-course-2-term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Shop.props",
+      "PackagePath": "build\\Shop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Shop.props",
+      "PackagePath": "buildMultiTargeting\\Shop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Shop.props",
+      "PackagePath": "buildTransitive\\Shop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

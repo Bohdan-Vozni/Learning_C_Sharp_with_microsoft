@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="ActionForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Add_newMedicalCard1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Authorization.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DepartmentForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="DoctorForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="EpisodeForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="GenerateReportUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Add_newPatient.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="medicalCardForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="MedicationForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="PatientForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ProcedureClientForAdminUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ForAllReportUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

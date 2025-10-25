@@ -1,0 +1,91 @@
+﻿@using Microsoft.AspNetCore.Http
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href= "~/css/bootstrap.min.css.map" rel ="stylesheet " tyte = "text/css" />
+
+    <link href= "~/css/main_style.css" rel ="stylesheet " tyte = "text/css" />
+    <link href= "~/css/footer_style.css" rel ="stylesheet " tyte = "text/css" />
+    <link href= "~/css/header_style.css" rel ="stylesheet " tyte = "text/css" />
+
+
+</head>
+<body>
+
+    <header>
+
+
+
+
+        <ul class="nav">
+            <li><a asp-controller="Home" asp-action="Index" class="nav-link px-2 text-secondary">Home</a></li>
+            <li><a href="/ShopCart" class="nav-link px-2 text-white">Корзина</a></li>
+            <li><a href="/Cars/List" class="nav-link px-2 text-white">Всі машини</a></li>
+            <li><a href="/Cars/List/electro" class="nav-link px-2 text-white">Електро</a></li>
+            <li><a href="/Cars/List/fuel" class="nav-link px-2 text-white">Бензинові</a></li>
+
+        </ul>
+
+        <form class="search" role="search">
+            <input type="search" class="form-control form-control-dark text-bg-dark" placeholder="Search..." aria-label="Search">
+        </form>
+
+        <div class="text-end">
+
+
+            @{
+                var user = Context.Session.GetString("User");
+            }
+
+            @if (!string.IsNullOrEmpty(user))
+            {
+                    @* <a href="/Dashboard/PersonalAccount">Особистий кабінет</a>
+                    <a href="/Account/Logout">Вийти</a> *@
+
+                <form asp-controller="Dashboard" asp-action="personal_account" method = "get">
+                    <button  type="submit" class="btn btn-outline-light me-2">Особистий кабінет</button>
+                </form>
+
+                <form asp-controller="Account" asp-action="Logout" method = "get">
+                        <button  type="submit" class="btn btn-warning">Вийти</button>
+                </form>
+
+              
+            }
+            else
+            {
+            <form asp-controller="Account" asp-action="Login" method = "get">
+                <button  type="submit" class="btn btn-outline-light me-2">Login</button>
+            </form>
+
+            <form asp-controller="Account" asp-action="SignUp" method = "get">
+                        <button  type="submit" class="btn btn-warning">Sign-up</button>
+            </form>
+
+            
+       
+            }
+        </div>
+            
+      
+   
+  </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+ <footer class="container"> 
+
+    <p><a href="#">Back to top</a> </p> 
+    <p>© 2025 Company, Inc. · <a href="#">Privacy</a> · <a href="#">Terms</a></p> 
+    
+
+  </footer> 
+
+    <script src ="~/js/bootstrap.min.js.map"></script>
+</body>
+</html>

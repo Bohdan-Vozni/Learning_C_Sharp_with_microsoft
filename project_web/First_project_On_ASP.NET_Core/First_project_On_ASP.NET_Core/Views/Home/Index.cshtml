@@ -1,0 +1,16 @@
+﻿@model HomeViewModel
+
+
+<h1>Кращі автомобілі</h1> 
+
+<div class= "row mt-5 mb-2">
+    @{ 
+        foreach (Car car in Model.favCars)
+        {
+            @Html.Partial("Allcars", car)
+
+        }
+
+    }
+
+</divv>

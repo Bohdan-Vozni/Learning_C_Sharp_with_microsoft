@@ -1,0 +1,12 @@
+D:\learning_the_С_sharp_language\Learning_microsoft\First_project_On_ASP.NET_Core – копія\First_project_On_ASP.NET_Core\wwwroot\js\bootstrap.min.js.map
+D:\learning_the_С_sharp_language\Learning_microsoft\First_project_On_ASP.NET_Core – копія\First_project_On_ASP.NET_Core\wwwroot\css\footer_style.css
+D:\learning_the_С_sharp_language\Learning_microsoft\First_project_On_ASP.NET_Core – копія\First_project_On_ASP.NET_Core\wwwroot\css\header_style.css
+D:\learning_the_С_sharp_language\Learning_microsoft\First_project_On_ASP.NET_Core – копія\First_project_On_ASP.NET_Core\wwwroot\css\main_style.css
+D:\learning_the_С_sharp_language\Learning_microsoft\First_project_On_ASP.NET_Core – копія\First_project_On_ASP.NET_Core\wwwroot\css\bootstrap.min.css.map
+wwwroot\css\bootstrap.min.css.map
+wwwroot\css\footer_style.css
+wwwroot\css\header_style.css
+wwwroot\css\main_style.css
+wwwroot\img\audirs7.jpg
+wwwroot\img\teslavodel3.jpg
+wwwroot\js\bootstrap.min.js.map

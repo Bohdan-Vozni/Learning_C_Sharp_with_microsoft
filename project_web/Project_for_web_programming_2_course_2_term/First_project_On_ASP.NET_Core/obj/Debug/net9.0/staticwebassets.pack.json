@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css",
+      "PackagePath": "staticwebassets\\css\\ChangeInfoAuto_style.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css",
+      "PackagePath": "staticwebassets\\css\\addAuto_style.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "PackagePath": "staticwebassets\\css\\footer_style.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "PackagePath": "staticwebassets\\css\\header_style.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css",
+      "PackagePath": "staticwebassets\\css\\loginInSite.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "PackagePath": "staticwebassets\\css\\main_style.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css",
+      "PackagePath": "staticwebassets\\css\\personal_account.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css",
+      "PackagePath": "staticwebassets\\css\\shop_style.css"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "PackagePath": "staticwebassets\\img\\audirs7.jpg"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "PackagePath": "staticwebassets\\img\\teslavodel3.jpg"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js",
+      "PackagePath": "staticwebassets\\js\\AuditForPassword.js"
+    },
+    {
+      "Id": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Shop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Shop.props",
+      "PackagePath": "build\\Shop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Shop.props",
+      "PackagePath": "buildMultiTargeting\\Shop.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Shop.props",
+      "PackagePath": "buildTransitive\\Shop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

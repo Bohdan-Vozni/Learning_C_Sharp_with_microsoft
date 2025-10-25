@@ -1,0 +1,64 @@
+﻿@model Shop.Data.Models.User 
+<!-- Вказуємо модель, яку будемо використовувати -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Account</title>
+</head>
+<body>
+
+    <h2>Personal Account</h2>
+
+    <table>
+        <tr>
+            <th>Field</th>
+            <th>Value</th>
+        </tr>
+        <tr>
+            <td>Login</td>
+            <td>@Model.name</td> <!-- Виводимо ім'я -->
+        </tr>
+        <tr>
+            <td>Surname</td>
+            <td>@Model.surname</td> <!-- Виводимо прізвище -->
+        </tr>
+        <tr>
+            <td>Middle Name</td>
+            <td>@Model.middlename</td> <!-- Виводимо по-батькові -->
+        </tr>
+        <tr>
+            <td>Age</td>
+            <td>@Model.age</td> <!-- Виводимо вік -->
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td>@Model.email</td> <!-- Виводимо email -->
+        </tr>
+        <tr>
+            <td>Phone</td>
+            <td>@Model.phone</td> <!-- Виводимо телефон -->
+        </tr>
+        <tr>
+            <td>Login</td>
+            <td>@Model.login</td> <!-- Виводимо логін -->
+        </tr>
+        <tr>
+            <td>Password</td>
+            <td>@Model.password</td> <!-- Виводимо пароль -->
+        </tr>
+        <tr>
+            <td>Admin</td>
+            <td>@Model.isAdmin</td> <!-- Виводимо, чи є адміністратор -->
+        </tr>
+    </table>
+
+    <form asp-controller="Account" asp-action="Logout" method="post">
+        <button type="submit">Logout</button>
+    </form>
+
+</body>
+</html>

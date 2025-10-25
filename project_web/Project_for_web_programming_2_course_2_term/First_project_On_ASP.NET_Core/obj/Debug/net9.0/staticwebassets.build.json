@@ -1,0 +1,3968 @@
+{
+  "Version": 1,
+  "Hash": "gE1pnJaj0PoWdf0wR2hpZcb1KjZpVypIYneqt4nwtk4=",
+  "Source": "Shop",
+  "BasePath": "_content/Shop",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Shop\\wwwroot",
+      "Source": "Shop",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "js/bootstrap.min.js#[.{fingerprint=0j3bgjxly4}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "s9vzkbm4vd",
+      "Integrity": "EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\37s7c0kpv6-n6i7b9k227.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "js/AuditForPassword#[.{fingerprint=n6i7b9k227}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "m3hxfan68i",
+      "Integrity": "LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\82ftrgahqb-hw4rexlfgd.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/loginInSite#[.{fingerprint=hw4rexlfgd}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "swo3vs0fdk",
+      "Integrity": "JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\axtiumldwj-ml2yr71cmy.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/addAuto_style#[.{fingerprint=ml2yr71cmy}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "sfk8lzxplj",
+      "Integrity": "eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\dlqobke9gt-7e4u2ekyvd.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/personal_account#[.{fingerprint=7e4u2ekyvd}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "18atuqifsg",
+      "Integrity": "/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\h8zckrthwo-71889jvvyp.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/ChangeInfoAuto_style#[.{fingerprint=71889jvvyp}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "zwq15q5iuj",
+      "Integrity": "fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-1v8w1e7zur.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/footer_style#[.{fingerprint=1v8w1e7zur}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "fu8509seri",
+      "Integrity": "+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-e7mvtg67eo.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/header_style#[.{fingerprint=e7mvtg67eo}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "7b7qrhvnj9",
+      "Integrity": "fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-c9in3is630.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/main_style#[.{fingerprint=c9in3is630}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "r5isu5wqt4",
+      "Integrity": "79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zemwpp4kay-upfuegfa78.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/shop_style#[.{fingerprint=upfuegfa78}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "jjzq2wq7w8",
+      "Integrity": "kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/bootstrap.min.css#[.{fingerprint=v0zj4ognzu}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "77t5enldb7",
+      "Integrity": "Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/addAuto_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "ml2yr71cmy",
+      "Integrity": "qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\addAuto_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/bootstrap.min.css#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "v0zj4ognzu",
+      "Integrity": "8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/ChangeInfoAuto_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "71889jvvyp",
+      "Integrity": "VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\ChangeInfoAuto_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/footer_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1v8w1e7zur",
+      "Integrity": "I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\footer_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/header_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "e7mvtg67eo",
+      "Integrity": "1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\header_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/loginInSite#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hw4rexlfgd",
+      "Integrity": "b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\loginInSite.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/main_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "c9in3is630",
+      "Integrity": "0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\main_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/personal_account#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7e4u2ekyvd",
+      "Integrity": "v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\personal_account.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "css/shop_style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "upfuegfa78",
+      "Integrity": "7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\shop_style.css"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "img/audirs7#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9thtgfxiyk",
+      "Integrity": "k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\audirs7.jpg"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "img/teslavodel3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "4zgtzf2wxo",
+      "Integrity": "0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\teslavodel3.jpg"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "js/AuditForPassword#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "n6i7b9k227",
+      "Integrity": "MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\AuditForPassword.js"
+    },
+    {
+      "Identity": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "SourceId": "Shop",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\",
+      "BasePath": "_content/Shop",
+      "RelativePath": "js/bootstrap.min.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0j3bgjxly4",
+      "Integrity": "ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\bootstrap.min.js.map"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/addAuto_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\axtiumldwj-ml2yr71cmy.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001418439716"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:10:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4="
+        }
+      ]
+    },
+    {
+      "Route": "css/addAuto_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1670"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:10:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4="
+        }
+      ]
+    },
+    {
+      "Route": "css/addAuto_style.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\axtiumldwj-ml2yr71cmy.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:10:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/addAuto_style.ml2yr71cmy.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\axtiumldwj-ml2yr71cmy.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001418439716"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:10:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ml2yr71cmy"
+        },
+        {
+          "Name": "label",
+          "Value": "css/addAuto_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4="
+        }
+      ]
+    },
+    {
+      "Route": "css/addAuto_style.ml2yr71cmy.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\addAuto_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1670"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:10:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ml2yr71cmy"
+        },
+        {
+          "Name": "label",
+          "Value": "css/addAuto_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qsg+pFZUYP4WI/d40PqaXPXprLLpqycFrm3woRDCSN4="
+        }
+      ]
+    },
+    {
+      "Route": "css/addAuto_style.ml2yr71cmy.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\axtiumldwj-ml2yr71cmy.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:10:33 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "ml2yr71cmy"
+        },
+        {
+          "Name": "label",
+          "Value": "css/addAuto_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eAorsYvXt+Zy/FzaglDxM86T+6kIwPe5PbAaMySg73Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010874175"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "589892"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.map.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.v0zj4ognzu.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010874175"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0zj4ognzu"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.v0zj4ognzu.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "589892"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0zj4ognzu"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8SM4U2NQpCLGTQLW5D/x3qSTwxVq2CP+GXYc3V1WwFs="
+        }
+      ]
+    },
+    {
+      "Route": "css/bootstrap.min.css.v0zj4ognzu.map.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zqt3h5d3z5-v0zj4ognzu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "91960"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "v0zj4ognzu"
+        },
+        {
+          "Name": "label",
+          "Value": "css/bootstrap.min.css.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ez3ceWLr2D4WzWEtd0AgNaoRd/oY3XS1P5pFtgjHfAs="
+        }
+      ]
+    },
+    {
+      "Route": "css/ChangeInfoAuto_style.71889jvvyp.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\h8zckrthwo-71889jvvyp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001418439716"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "71889jvvyp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/ChangeInfoAuto_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M="
+        }
+      ]
+    },
+    {
+      "Route": "css/ChangeInfoAuto_style.71889jvvyp.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1671"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "71889jvvyp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/ChangeInfoAuto_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M="
+        }
+      ]
+    },
+    {
+      "Route": "css/ChangeInfoAuto_style.71889jvvyp.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\h8zckrthwo-71889jvvyp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "71889jvvyp"
+        },
+        {
+          "Name": "label",
+          "Value": "css/ChangeInfoAuto_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk="
+        }
+      ]
+    },
+    {
+      "Route": "css/ChangeInfoAuto_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\h8zckrthwo-71889jvvyp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001418439716"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M="
+        }
+      ]
+    },
+    {
+      "Route": "css/ChangeInfoAuto_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\ChangeInfoAuto_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1671"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VaDmpFVpHWKOw/Do5CLAg9Q+aPXbDCP6m8okfLahh4M="
+        }
+      ]
+    },
+    {
+      "Route": "css/ChangeInfoAuto_style.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\h8zckrthwo-71889jvvyp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "704"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 20:33:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fSTk/mcg17+3rGh53uxJH0a0yUKucFNYBvlyfV1kjgk="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.1v8w1e7zur.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-1v8w1e7zur.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001941747573"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "514"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 09:15:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1v8w1e7zur"
+        },
+        {
+          "Name": "label",
+          "Value": "css/footer_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.1v8w1e7zur.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1013"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 09:15:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1v8w1e7zur"
+        },
+        {
+          "Name": "label",
+          "Value": "css/footer_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.1v8w1e7zur.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-1v8w1e7zur.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "514"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 09:15:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1v8w1e7zur"
+        },
+        {
+          "Name": "label",
+          "Value": "css/footer_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-1v8w1e7zur.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001941747573"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "514"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 09:15:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\footer_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1013"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 09:15:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-I0Kk+524PBPkjeXAdKRW+WtmXmKmvWKePDfVagC5vHk="
+        }
+      ]
+    },
+    {
+      "Route": "css/footer_style.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\pncn0hezq5-1v8w1e7zur.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "514"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 09:15:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+T/8Ysm+PA74SbFS3187gipKU/Pr3089EZQilV0y1ho="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-e7mvtg67eo.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001508295626"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "662"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 08:47:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 08:47:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-e7mvtg67eo.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "662"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 08:47:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.e7mvtg67eo.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-e7mvtg67eo.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001508295626"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "662"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 08:47:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e7mvtg67eo"
+        },
+        {
+          "Name": "label",
+          "Value": "css/header_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.e7mvtg67eo.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\header_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 08:47:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e7mvtg67eo"
+        },
+        {
+          "Name": "label",
+          "Value": "css/header_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1uBLf5SELcaTQcByIznXzhjN07+/cx+K5WOtQgCzO6E="
+        }
+      ]
+    },
+    {
+      "Route": "css/header_style.e7mvtg67eo.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\r95kcmvs5x-e7mvtg67eo.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "662"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 08:47:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e7mvtg67eo"
+        },
+        {
+          "Name": "label",
+          "Value": "css/header_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fcnCYJVJ+/GJh1oKct9Ez7Kzu+7gabgMg1Kom4kWvqQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/loginInSite.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\82ftrgahqb-hw4rexlfgd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001345895020"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "742"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 21:02:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY="
+        }
+      ]
+    },
+    {
+      "Route": "css/loginInSite.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 21:02:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY="
+        }
+      ]
+    },
+    {
+      "Route": "css/loginInSite.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\82ftrgahqb-hw4rexlfgd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "742"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 21:02:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI="
+        }
+      ]
+    },
+    {
+      "Route": "css/loginInSite.hw4rexlfgd.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\82ftrgahqb-hw4rexlfgd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001345895020"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "742"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 21:02:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hw4rexlfgd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/loginInSite.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY="
+        }
+      ]
+    },
+    {
+      "Route": "css/loginInSite.hw4rexlfgd.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\loginInSite.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1717"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 21:02:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hw4rexlfgd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/loginInSite.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b6ywxClZIn3Y/Kv/n+S1ZnhUGaSH9u9onYH2FUpBAmY="
+        }
+      ]
+    },
+    {
+      "Route": "css/loginInSite.hw4rexlfgd.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\82ftrgahqb-hw4rexlfgd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "742"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 21:02:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hw4rexlfgd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/loginInSite.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JDBGiuiA4UGKvxDZLKJ5EkTdKb0BAaFb9C+kvAbZ2SI="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.c9in3is630.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-c9in3is630.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001838235294"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c9in3is630"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.c9in3is630.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "959"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c9in3is630"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.c9in3is630.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-c9in3is630.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "c9in3is630"
+        },
+        {
+          "Name": "label",
+          "Value": "css/main_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-c9in3is630.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001838235294"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\main_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "959"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0JgkFhsQT1esHVsH1jMtcOr/xV5kQ1az78vTxWFuVbg="
+        }
+      ]
+    },
+    {
+      "Route": "css/main_style.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\ywjw199viu-c9in3is630.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-79xrn4pj0wsNdiQlVFA99KqlusJmz23SsAajVLxzbkg="
+        }
+      ]
+    },
+    {
+      "Route": "css/personal_account.7e4u2ekyvd.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\dlqobke9gt-7e4u2ekyvd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001161440186"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7e4u2ekyvd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/personal_account.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE="
+        }
+      ]
+    },
+    {
+      "Route": "css/personal_account.7e4u2ekyvd.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2233"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7e4u2ekyvd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/personal_account.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE="
+        }
+      ]
+    },
+    {
+      "Route": "css/personal_account.7e4u2ekyvd.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\dlqobke9gt-7e4u2ekyvd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7e4u2ekyvd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/personal_account.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE="
+        }
+      ]
+    },
+    {
+      "Route": "css/personal_account.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\dlqobke9gt-7e4u2ekyvd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001161440186"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE="
+        }
+      ]
+    },
+    {
+      "Route": "css/personal_account.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\personal_account.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2233"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-v2tSsbcA27h5+zEdMBBq7SYhLwSSVqUH3v6pf7dU1xE="
+        }
+      ]
+    },
+    {
+      "Route": "css/personal_account.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\dlqobke9gt-7e4u2ekyvd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "860"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 13:40:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/8BEqWyL+pW/udcanIEfLSOfQ/LeEX0tLygbJKlDtNE="
+        }
+      ]
+    },
+    {
+      "Route": "css/shop_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zemwpp4kay-upfuegfa78.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001329787234"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "751"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 17:43:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA="
+        }
+      ]
+    },
+    {
+      "Route": "css/shop_style.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1821"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 17:43:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA="
+        }
+      ]
+    },
+    {
+      "Route": "css/shop_style.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zemwpp4kay-upfuegfa78.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "751"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 17:43:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI="
+        }
+      ]
+    },
+    {
+      "Route": "css/shop_style.upfuegfa78.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zemwpp4kay-upfuegfa78.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001329787234"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "751"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 17:43:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "upfuegfa78"
+        },
+        {
+          "Name": "label",
+          "Value": "css/shop_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA="
+        }
+      ]
+    },
+    {
+      "Route": "css/shop_style.upfuegfa78.css",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\css\\shop_style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1821"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 17:43:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "upfuegfa78"
+        },
+        {
+          "Name": "label",
+          "Value": "css/shop_style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7tZhi7wl68bvfBW+jrLrg7IgzSy3xXYIlHvFa7wdRQA="
+        }
+      ]
+    },
+    {
+      "Route": "css/shop_style.upfuegfa78.css.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\zemwpp4kay-upfuegfa78.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "751"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Apr 2025 17:43:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "upfuegfa78"
+        },
+        {
+          "Name": "label",
+          "Value": "css/shop_style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kadJLSpZgrGVoXpVQkHihkOxKwEynXCBULoqbgJpakI="
+        }
+      ]
+    },
+    {
+      "Route": "img/audirs7.9thtgfxiyk.jpg",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11205"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:12:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9thtgfxiyk"
+        },
+        {
+          "Name": "label",
+          "Value": "img/audirs7.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA="
+        }
+      ]
+    },
+    {
+      "Route": "img/audirs7.jpg",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\audirs7.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11205"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Feb 2025 20:12:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k8TtmBLxEh+zUx1XbdnwBZllY0X+OywCNMvZv/2jDOA="
+        }
+      ]
+    },
+    {
+      "Route": "img/teslavodel3.4zgtzf2wxo.jpg",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 15:22:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "4zgtzf2wxo"
+        },
+        {
+          "Name": "label",
+          "Value": "img/teslavodel3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo="
+        }
+      ]
+    },
+    {
+      "Route": "img/teslavodel3.jpg",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\img\\teslavodel3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7016"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 07 Feb 2025 15:22:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0EWTh0++y4W0NkoP1ahLYgBE2zt5mtZwgKHFMlHYqIo="
+        }
+      ]
+    },
+    {
+      "Route": "js/AuditForPassword.js",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\37s7c0kpv6-n6i7b9k227.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002262443439"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "441"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 20:49:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4="
+        }
+      ]
+    },
+    {
+      "Route": "js/AuditForPassword.js",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1082"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 20:49:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4="
+        }
+      ]
+    },
+    {
+      "Route": "js/AuditForPassword.js.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\37s7c0kpv6-n6i7b9k227.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "441"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 20:49:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0="
+        }
+      ]
+    },
+    {
+      "Route": "js/AuditForPassword.n6i7b9k227.js",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\37s7c0kpv6-n6i7b9k227.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002262443439"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "441"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 20:49:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n6i7b9k227"
+        },
+        {
+          "Name": "label",
+          "Value": "js/AuditForPassword.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4="
+        }
+      ]
+    },
+    {
+      "Route": "js/AuditForPassword.n6i7b9k227.js",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\AuditForPassword.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1082"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 20:49:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n6i7b9k227"
+        },
+        {
+          "Name": "label",
+          "Value": "js/AuditForPassword.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MTmpK0+fyRaWVtUJA9UTgJdFTNcQeVirPeV3WGi67K4="
+        }
+      ]
+    },
+    {
+      "Route": "js/AuditForPassword.n6i7b9k227.js.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\37s7c0kpv6-n6i7b9k227.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "441"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 12 Apr 2025 20:49:25 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "n6i7b9k227"
+        },
+        {
+          "Name": "label",
+          "Value": "js/AuditForPassword.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LmTtetWt0yb5qy4aSRhcwfEOzPZg01cR1oyJ/v40V/0="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.0j3bgjxly4.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000018009905"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0j3bgjxly4"
+        },
+        {
+          "Name": "label",
+          "Value": "js/bootstrap.min.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.0j3bgjxly4.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "220561"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0j3bgjxly4"
+        },
+        {
+          "Name": "label",
+          "Value": "js/bootstrap.min.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.0j3bgjxly4.map.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0j3bgjxly4"
+        },
+        {
+          "Name": "label",
+          "Value": "js/bootstrap.min.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000018009905"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.map",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\wwwroot\\js\\bootstrap.min.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "220561"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZI01e/ns473GKvACG4McggJdxvFfFIw4xspwQiG8Ye4="
+        }
+      ]
+    },
+    {
+      "Route": "js/bootstrap.min.js.map.gz",
+      "AssetFile": "D:\\visual_studio_project\\2_course\\2_term\\Web_analysis_Project\\Project_for_web_programming_2_course_2_term\\First_project_On_ASP.NET_Core\\obj\\Debug\\net9.0\\compressed\\2po90k8ojp-0j3bgjxly4.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "55524"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 20 Feb 2024 15:04:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EImWkSMXEOh40HFlhmq90VTXlOCYqWVzWn4vPxUhiA8="
+        }
+      ]
+    }
+  ]
+}
